@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVA Archon II's icon: the four elemental rings (fire, water, air, earth) around a summoning star, half Order's
+       light and half Chaos's dark. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after
+       changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="#1a1430"/>
+    <path d="M0 0 H128 V256 H0 Z" fill="#2c2a5a"/>
+  </g>
+  <!-- the four rings -->
+  <circle cx="80" cy="80" r="40" fill="none" stroke="#ff6a2a" stroke-width="16"/>
+  <circle cx="176" cy="80" r="40" fill="none" stroke="#e8f4ff" stroke-width="16"/>
+  <circle cx="80" cy="176" r="40" fill="none" stroke="#3a8cff" stroke-width="16"/>
+  <circle cx="176" cy="176" r="40" fill="none" stroke="#5cb84a" stroke-width="16"/>
+  <circle cx="80" cy="80" r="14" fill="#ffb040"/>
+  <circle cx="176" cy="80" r="14" fill="#a8d8f0"/>
+  <circle cx="80" cy="176" r="14" fill="#8cc4ff"/>
+  <circle cx="176" cy="176" r="14" fill="#a07a40"/>
+  <!-- the summoning star at the centre -->
+  <path d="M128 92 L138 118 L164 128 L138 138 L128 164 L118 138 L92 128 L118 118 Z" fill="#ffe680" stroke="#1a1430" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#b8a8ff" stroke-opacity="0.55" stroke-width="5"/>
+</svg>

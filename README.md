@@ -93,12 +93,22 @@ for Windows, macOS and Linux, on both Intel/AMD and ARM. **Latest build** is reb
 | Linux | `AVAArchon2-linux-x64.tar.gz`, `AVAArchon2-linux-arm64.tar.gz`, `AVAArchon2-linux-arm.tar.gz` |
 
 ```bash
-tar -xzf AVAArchon2-linux-x64.tar.gz     # or linux-arm64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVAArchon2-linux-x64.tar.gz     # or linux-arm64, linux-arm
 ./AVAArchon2
 ```
 
-On Windows, unzip the archive and run `AVAArchon2.exe`. On macOS, if Gatekeeper refuses to open it,
-run `xattr -d com.apple.quarantine AVAArchon2` once. To play without sound, run it with `--no-audio`.
+- **Windows**: unzip and run `AVAArchon2.exe`.
+- **macOS**: untar and open `AVAArchon2.app`. It isn't signed with an Apple developer ID, so the first time macOS
+  won't open it: choose **Done**, then open **System Settings › Privacy & Security**, scroll down to the note about
+  AVAArchon2 and click **Open Anyway**. If macOS says instead that the app "is damaged and can't be opened", clear the
+  download mark once in Terminal, in the folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVAArchon2.app
+  ```
+- **Linux**: untar and run `./AVAArchon2`. To put it in the app launcher with its icon, run
+  `./AVAArchon2 install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+Run with `--no-audio` for silence; `AVAArchon2 --version` prints the version and exits.
 
 **Sound** comes through OpenAL Soft, which is built in for every platform. In a virtual machine the
 game detects the VM and uses a larger audio buffer, so the sound doesn't break up.
